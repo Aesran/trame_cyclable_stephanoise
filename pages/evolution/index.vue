@@ -43,7 +43,9 @@ const years = ref([
   { label: '2021', match: (year) => year === 2021, isChecked: false },
   { label: '2022', match: (year) => year === 2022, isChecked: false },
   { label: '2023', match: (year) => year === 2023, isChecked: false },
-  { label: '2024', match: (year) => year === 2024, isChecked: false }
+  { label: '2024', match: (year) => year === 2024, isChecked: false },
+  { label: '2025', match: (year) => year === 2025, isChecked: false },
+  { label: '2026', match: (year) => year === 2026, isChecked: false }
 ]);
 
 const { data: voies } = await useAsyncData(() => {
