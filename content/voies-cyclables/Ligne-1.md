@@ -13,26 +13,23 @@ La traversée à vélo de l’axe Nord – Sud de Saint-Étienne représente pro
 La réalisation complète de cet axe vélo Nord-Sud de la traversée de Saint-Étienne devrait être la priorité des aménagements cyclables sur le territoire de Loire Sud, dans le but d’augmenter significativement la part modale cyclable.
 
 ## Etat actuel
-Seules les rues des Docteurs Charcot et du 11 novembre jusqu'au campus Tréfilerie ont été aménagées avec une voie unidirectionnelle montante et descendante le long du de la ligne du tram.
+La rue Ambroise Paré a été aménagée suite à des essais de neutralisation d’une voie de circulation lors des coronapistes en 2020. L'essai concluant a permis de réaliser une piste bidirectionnelle sécurisée entre la Ricamarie et l'hôpital Bellevue. Une première section a été réalisée en 2024 vers Solaure.
+
+Les rues des Docteurs Charcot et du 11 novembre, jusqu’au campus Tréfilerie, ont été équipées d’une voie unidirectionnelle à sens montant et descendant le long de la ligne de tramway.
 
 
-A la gare de la Terrasse, un court aménagement a été réalisé sans connexion ni possibilité de l'emprunter en vélo. Reste en attente l'aménagement de la rue Bergson et de la place Massenet  à la Terrasse.
+A la gare de la Terrasse, un court aménagement a été réalisé connecté à l'aménagement de la rue Bergson et de la place Massenet à la Terrasse à venir.
+
+La rue Bergson, création d'une piste cyclable unidirectionnelle dans le sens de circulation le long de la voie du tram. Une voie de circulation est neutralisée dans les deux sens pour la création de la piste. 
+
+La rue Pierre Mendès France – création de la première partie d'une piste cyclable bidirectionnelle reliant la place Massenet au rond-point du parc Relais. La piste longe la ligne de tramway jusqu'à l'arrêt de tram cité de l'agriculture, traverse la voie et continuera le long du lycée Simone Veil. Cette infrastructure offrira un itinéraire sécurisé aux cyclistes, facilitant leurs déplacements entre le quartier de la Terrasse et le centre hospitalier universitaire. L'aménagement sera réalisé en deux temps, un premier entre la place Massenet et l'arrêt de tram cité de l'agriculture. Et le second tronçon en 2026. 
 
 ## Prochaines réalisations 
 
-Cet axe devrait connaître plusieurs avancées d'ici fin 2026 :
+- La traversée de la place Massenet à la Terrasse et le lien avec les aménagements cyclables de proximité font l’objet d’une étude urbaine sur le pôle multimodal Massenet. Plusieurs réunions publiques de concertation auxquelles OCIVELO a participé ont eu lieu en 2024. Cet aménagement cyclable s'intègre dans un aménagement global de la place, avec plus de végétalisation et des circulations plus fluides pour les piétons, les cyclistes et les transports en commun. Cet aménagement est reporter après 2026.
 
 
-- La rue Ambroise Paré est en cours d'aménagement suite à des essais de neutralisation d’une voie de circulation lors des coronapistes en 2020. L'essai concluant devrait permettre de réaliser une piste bidirectionnelle sécurisée entre la Ricamarie et l'hôpital Bellevue. Une première section a été réalisée en 2024 vers Solaure.
-
-
-- La traversée de la place Massenet à la Terrasse et le lien avec les aménagements cyclables de proximité font l’objet d’une étude urbaine sur le pôle multimodal Massenet. Plusieurs réunions publiques de concertation auxquelles OCIVELO a participé ont eu lieu en 2024. Cet aménagement cyclable s'intègre dans un aménagement global de la place, avec plus de végétalisation et des circulations plus fluides pour les piétons, les cyclistes et les transports en commun. Cette aménagement est reporter apres 2026.
-
-
-- La rue Bergson, création d'une piste cyclable unidirectionnelle dans le sens de circulation le long de la voie du tram. Une voie de circulation sera neutralisée dans les deux sens pour la création de la piste. Les travaux débuteront en juin 2025 avec une première étape de réaménagement entre les rues Barrouin et Claude-Odde, suivie par une seconde phase entre les rues Claude-Odde et Léon-Leponce, prévue pour la fin de l’année 2025 et le début de l’année 2026. 
-
-
-- La rue Pierre Mendès France – ce projet prévoit la création d'une piste cyclable bidirectionnelle reliant la place Massenet au rond-point du parc Relais. La piste longe la ligne de tramway jusqu'à l'arrêt de tram cité de l'agriculture, traverse la voie et continuera le long du lycée Simone Veil. Cette infrastructure offrira un itinéraire sécurisé aux cyclistes, facilitant leurs déplacements entre le quartier de la Terrasse et le centre hospitalier universitaire. L'aménagement sera réalisé en deux temps, un premier entre la place Massenet et l'arrêt de tram cité de l'agriculture. Et le second tronçon en 2026. 
+- La suite de la rue Pierre Mendès France avec la fin des travaux sur les bâtiments proche du lycée
 
 
 ## Points d’améliorations
@@ -43,7 +40,17 @@ Le passage de l’arrêt de tramway Campus Tréfilerie (virage en angle droit, s
 
 La traversée du centre ville du réseau structurant doit être étudiée, afin de proposer une alternative crédible aux voies du tramway.
 
+La traverser de la place Bellevue
+
 ## Archive des réalisations
+
+- 2026 - Rue Bergson 1,1 Km
+
+
+- 2025 - Avenue Pierre Mendes France 0,7 Km
+
+
+- 2025 - Rue Ambroise Paré -1,2 Km
 
 
 - 2024 - secteur Solaure entre le carrefour de la croix de l’Horme et le rond point Louis Courrier. Piste Bidirectionnelle - 0,6 km

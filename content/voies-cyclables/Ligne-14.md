@@ -30,6 +30,9 @@ A l’horizon 2026, il est prévu de prolonger l’aménagement cyclable en dire
 
 ## Archive des réalisations
 
+2025 - piste cyclable de la Croix de l'Orme à la Ricamarie
+
+2025 - Avenue Roger Salengro à Unieux, qui n'est pour l'instant pas raccordé aux autres pistes.
 
 2022 - 2026 - Piste cyclable Bidirectionnelle - Rue J.Jasckson - 1,1 km
 
