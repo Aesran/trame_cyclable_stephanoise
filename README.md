@@ -3,7 +3,7 @@
 ## Qu'est-ce que La Trame Cyclable Stéphanoise ?
 Il s'agit d'une plateforme web permettant la visualisation du projet de réseau cyclable structurant sur la métropole de Saint-Etienne et dans la loire.
 
-C'est une dupliquation du site Cyclopolis, sous licence MIT, développé par des bénévoles de l'association lyonnaise "La Ville à Vélo" avec leur autorisation par Ocivélo sur la métropole stéphanoise. Il a été entièrement réalisé par des bénévoles d'Ocivélo et O2 de l'oxygene qui a pour objectif principal de suivre le développement du projet du plan vélo de la métropole Stéphanoise.
+C'est une dupliquation du site Cyclopolis, sous licence MIT, développé par des bénévoles de l'association lyonnaise "La Ville à Vélo" avec leur autorisation par Ocivélo sur la métropole stéphanoise. Il a été entièrement réalisé par des bénévoles d'Ocivélo et O2 de l'Oxygène qui a pour objectif principal de suivre le développement du projet du plan vélo de la métropole Stéphanoise.
 
 On y retrouve en particulier :
 - une carte interactive permettant de visualiser les tracés des voies cyclables.

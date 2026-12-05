@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 12
+name: Trame Cyclable 12
 line: 12
 from: Saint-Étienne
 to: St Victor Sur Loire

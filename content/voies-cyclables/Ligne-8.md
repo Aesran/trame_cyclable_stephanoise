@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 8
+name: Trame Cyclable 8
 line: 8
 from: Saint-Étienne
 to: Sorbiers

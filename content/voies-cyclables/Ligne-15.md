@@ -1,5 +1,5 @@
 ---
-Name: Voie Stéphanoise 15
+Name: Trame Cyclable 15
 line: 15
 from: Firminy
 to: Saint Pal de Mons

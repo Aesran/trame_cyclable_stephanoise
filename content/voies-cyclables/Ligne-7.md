@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 7
+name: Trame Cyclable 7
 line: 7
 from: Saint-Étienne
 to: Rive de Gier

@@ -45,6 +45,16 @@ const socials = [
     icon: 'mdi:instagram'
   },
   {
+    name: 'Linkedin',
+    href: 'https://www.linkedin.com/company/ociv%C3%A9lo/',
+    icon: 'mdi:linkedin'
+  },
+  {
+    name: 'Instagram',
+    href: 'https://masto.bike/@ocivelo',
+    icon: 'mdi:mastodon'
+  },
+  {
     name: 'Site web',
     href: 'https://ocivelo.fr/',
     icon: 'mdi:link'
