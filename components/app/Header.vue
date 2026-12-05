@@ -1,19 +1,14 @@
 <template>
   <Popover id="navigation-header" class="relative z-50 bg-white shadow">
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="flex justify-between items-center py-3 sm:py-6 md:justify-start md:space-x-10">
+      <div class="flex justify-between items-center py-1 sm:py-2 md:justify-start md:space-x-10">
         <div class="flex justify-start items-center lg:w-0 lg:flex-1">
           <NuxtLink to="/" class="flex space-x-2">
             <span class="sr-only">Observatoire des politiques cyclables</span>
             <img
-              class="h-7 w-auto sm:h-8"
-              src="https://raw.githubusercontent.com/Aesran/voies_stephanoises/refs/heads/main/assets/0-blanc.png"
-              :alt="`logo ${getAssoName()}`"
-            >
-            <img
-              class="h-8 w-auto sm:h-10"
-              src="https://raw.githubusercontent.com/Aesran/voies_stephanoises/refs/heads/main/assets/0-Logo-obs-des-amenagements.png"
-              alt="Logo trame cyclables Stéphanois"
+              class="h-8 w-auto sm:h-16"
+              src="../../assets/logo-trame-cyclable-2026.svg"
+              alt="Logo trame cyclable stéphanoise"
             >
           </NuxtLink>
         </div>
