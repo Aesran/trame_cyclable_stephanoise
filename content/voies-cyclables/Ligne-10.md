@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 10
+name: Trame Cyclable 10
 line: 10
 from: CHU
 to: Andrézieux

@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 11
+name: Trame Cyclable 11
 line: 11
 from: Saint-Just-Saint-Rambert 
 to: Saint-Galmier
