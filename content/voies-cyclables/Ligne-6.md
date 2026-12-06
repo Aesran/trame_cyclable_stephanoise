@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 6
+name: Trame Cyclable 6
 line: 6
 from: Bergson
 to: Monthieu

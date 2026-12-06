@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 5
+name: Trame Cyclable 5
 line: 5
 from: La Terrasse
 to: Bellevue
