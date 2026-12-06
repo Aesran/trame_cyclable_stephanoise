@@ -22,15 +22,18 @@
         </div>
         <PopoverGroup as="nav" class="hidden md:flex space-x-10">
           <Popover v-slot="{ open }" class="relative">
-            <PopoverButton :class="[open ? 'text-gray-900' : 'text-gray-500', 'group inline-flex items-center rounded-md bg-white text-base font-medium hover:text-lvv-blue-600 focus:outline-none focus:ring-2 focus:ring-lvv-blue-600 focus:ring-offset-2']">
-              <NuxtLink
-                      to="/carte-interactive"
-                      class="text-base font-medium text-gray-500 hover:text-lvv-blue-600"
-                      @click="close()"
-                    >
-              <span>Cartes interactive</span>
-            </NuxtLink>
-              <Icon name="mdi:chevron-down" :class="[open ? 'text-gray-600' : 'text-gray-400', 'ml-2 h-5 w-5 group-hover:text-gray-500']" aria-hidden="true" />
+            <PopoverButton
+              :class="[
+                open ? 'text-gray-900' : 'text-gray-500',
+                'group inline-flex items-center rounded-md bg-white text-base font-medium hover:text-lvv-blue-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-lvv-blue-600 focus-visible:ring-offset-2',
+              ]"
+            >
+              <span>Cartes détaillées</span>
+              <Icon
+                name="mdi:chevron-down"
+                :class="[open ? 'text-gray-600' : 'text-gray-400', 'ml-2 h-5 w-5 group-hover:text-gray-500']"
+                aria-hidden="true"
+              />
             </PopoverButton>
             <transition
               enter-active-class="transition ease-out duration-200"
@@ -42,7 +45,40 @@
             >
               <PopoverPanel v-slot="{ close }" class="absolute left-1/2 z-10 mt-3 w-screen md:w-max max-w-md -translate-x-1/2 transform px-2 sm:px-0">
                 <div class="overflow-hidden rounded-lg shadow-lg ring-1 ring-black ring-opacity-5 bg-white">
-              
+                  <div class="p-4 flex flex-col gap-2">
+                    <NuxtLink
+                      :to="linkToMap"
+                      class="text-base font-medium text-gray-500 hover:text-lvv-blue-600"
+                      @click="close()"
+                    >
+                      Carte interactive
+                    </NuxtLink>
+                    <NuxtLink
+                      to="/evolution"
+                      class="text-base font-medium text-gray-500 hover:text-lvv-blue-600"
+                      @click="close()"
+                    >
+                      Évolution du réseau
+                    </NuxtLink>
+                    <NuxtLink
+                      to="/plan-officiel"
+                      class="text-base font-medium text-gray-500 hover:text-lvv-blue-600"
+                      @click="close()"
+                    >
+                      Plan officiel
+                    </NuxtLink>
+                    <NuxtLink
+                      :to="barometreVeloLink"
+                      target="_blank"
+                      class="flex align-center space-x-2 text-base font-medium text-gray-500 hover:text-lvv-blue-600"
+                      @click="close()"
+                    >
+                      <span>Baromètre FUB Saint-Étienne</span>
+                      <div class="flex items-center">
+                        <Icon name="mdi:launch" class="h-4 w-4" aria-hidden="true" />
+                      </div>
+                    </NuxtLink>
+                  </div>
                 </div>
               </PopoverPanel>
             </transition>
@@ -274,13 +310,18 @@ import { Popover, PopoverButton, PopoverGroup, PopoverPanel } from '@headlessui/
 const { getLineColor } = useColors();
 const { getVoieCyclablePath } = useUrl();
 const { getAssoName } = useConfig();
+const barometreVeloLink = 'https://www.barometre-velo.fr/2025/carte/#11.77/45.447/4.3939';
 
-const navItems = [
-  { name: 'Carte interactive', path: '/carte-interactive' },
-  { name: 'Plan officiel', path: '/plan-officiel' },
-  { name: 'Évolution du réseau', path: '/evolution' }
-  // { name: 'Services', path: '/services' },
-];
+const navItems = computed(() => [
+  { name: 'Carte interactive', path: linkToMap.value, target: '_self' },
+  { name: 'Plan officiel', path: '/plan-officiel', target: '_self' },
+  { name: 'Évolution du réseau', path: '/evolution', target: '_self' },
+  { name: 'Baromètre FUB Lyon', path: barometreVeloLink, target: '_blank' },
+]);
+
+const linkToMap = computed(() => {
+  return '/carte-interactive';
+});
 
 const { data: voies } = await useAsyncData(() => {
   return queryContent('voies-cyclables').where({ _type: 'markdown' }).find();
