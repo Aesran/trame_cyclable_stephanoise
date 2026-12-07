@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 14
+name: Trame Cyclable 14
 line: 14
 from: Saint-Etienne
 to: Le Pertuiset

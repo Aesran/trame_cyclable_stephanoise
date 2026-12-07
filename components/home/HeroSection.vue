@@ -39,8 +39,8 @@
               <span
                 class="mt-1 block text-4xl tracking-tight font-extrabold sm:text-5xl xl:text-6xl"
               >
-                <span class="block text-gray-900">Avancement de</span>
-                <span class="block text-lvv-blue-600">{{ getRevName() }}</span>
+                <span class="block text-gray-900">Avancement de la</span>
+                <span class="block text-lvv-blue-600">Trame Cyclable Stéphanoise</span>
               </span>
             </h1>
             <p

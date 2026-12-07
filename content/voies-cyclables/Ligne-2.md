@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 2
+name: Trame Cyclable 2
 line: 2
 from: Centre Deux
 to: Carnot

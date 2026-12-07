@@ -1,5 +1,5 @@
 ---
-name: La trame cyclable stephanoise 1
+name: Trame cyclable 1
 line: 1
 from: Hôpital Nord 
 to: Solaure

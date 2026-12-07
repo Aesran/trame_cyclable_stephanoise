@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 4
+name: Trame Cyclable 4
 line: 4
 from: Métare
 to: Technopole

@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 3
+name: Trame Cyclable 3
 line: 3
 from: Metare
 to: Carnot

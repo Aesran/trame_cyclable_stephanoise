@@ -1,5 +1,5 @@
 ---
-name: Voie Stéphanoise 9
+name: Trame Cyclable 9
 line: 9
 from: CHU
 to: Sorbiers
